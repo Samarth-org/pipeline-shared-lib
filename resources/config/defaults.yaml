@@ -1,0 +1,15 @@
+build:
+  nodeVersion: "18"
+  timeout: 30
+
+test:
+  command: "npm test -- --coverage"
+  coverageThreshold: 80
+
+deploy:
+  staging:
+    environment: staging
+    replicas: 1
+  production:
+    environment: production
+    replicas: 2
